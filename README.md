@@ -225,3 +225,4 @@ This writes plots into `results/`:
 - `sensitivity_rho.png`
 - `sensitivity_fd.png` (bar chart of local derivatives)
 
+# bermudean_lsmc_pricer
